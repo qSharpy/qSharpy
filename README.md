@@ -16,7 +16,7 @@ Hey, I'm Bogdan, from Romania. Pipelines, containers and dashboards are my home 
 **[Just Print](https://github.com/qSharpy/just-print)** prints from your phone. No ads, no account, and your files never leave your Wi-Fi.
 
 <p>
-<a href="https://github.com/qSharpy/azure-templates-navigator"><img src="assets/azure-templates-navigator.png" width="49%" alt="A graph of which pipelines use a template, in Azure Templates Navigator"></a>
+<a href="https://github.com/qSharpy/azure-templates-navigator"><img src="assets/azure-templates-navigator.png" width="49%" alt="Azure Templates Navigator: see your pipeline fail before you queue it"></a>
 <a href="https://qsharpy.github.io/just-print/"><img src="assets/just-print.png" width="49%" alt="Just Print: print from your phone, no ads, no account"></a>
 </p>
 
