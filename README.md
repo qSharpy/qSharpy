@@ -25,4 +25,15 @@ Hey, I'm Bogdan, from Romania. Pipelines, containers and dashboards are my home 
 - Learning AI properly, and sharing what I pick up
 - Making slow things fast, with graphs to prove it
 
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/relief-dark.svg">
+  <img src="assets/relief-light.svg" width="100%" alt="My last year of GitHub contributions, drawn as a relief map">
+</picture>
+</p>
+
 I'm on X as [@qeThaNoL](https://x.com/qeThaNoL). Come say hi, *în română* works too.
+
+<p align="center">
+  <img src="https://api.visitorbadge.io/api/VisitorHit?user=qsharpy&repo=qsharpy&countColor=%23e8480c" alt="Visitor count">
+</p>
