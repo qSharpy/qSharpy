@@ -1,32 +1,28 @@
-### Hello there
-<br />
-
-<p align='center'>
-  <code><img src="https://img.shields.io/badge/docker%20-%230db7ed.svg?&style=for-the-badge&logo=docker&logoColor=white"/></code>
-  <code><img src="https://img.shields.io/badge/AWS%20-%23FF9900.svg?&style=for-the-badge&logo=amazon-aws&logoColor=white"/></code>
-  <code><img src="https://img.shields.io/badge/jenkins%20-%232C5263.svg?&style=for-the-badge&logo=jenkins&logoColor=white"/></code>
-  <code><img src="https://img.shields.io/badge/github%20-%23121011.svg?&style=for-the-badge&logo=github&logoColor=white"/></code>
-  <code><img src="https://img.shields.io/badge/nginx%20-%23009639.svg?&style=for-the-badge&logo=nginx&logoColor=white"/></code>
-  <code><img src="https://img.shields.io/badge/mysql-%2300f.svg?&style=for-the-badge&logo=mysql&logoColor=white"/></code>
-  <code><img src="https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white"/></code>
-</p >
-
-<!--- 
-  if you have forked this to use on your profile, 
-  Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app` 
---->
-
-<!-- Change the `github-readme-stats.anuraghazra1.vercel.app` to `github-readme-stats.vercel.app`  -->
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=qSharpy&show_icons=true"/>
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qSharpy&layout=compact"/>
-
-<!--- 
-[![Bogdan's github stats](https://github-readme-stats.vercel.app/api?username=qSharpy&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=qSharpy&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-
---->
-
-<p align='center'>
-  <img src="http://estruyf-github.azurewebsites.net/api/VisitorHit?user=qsharpy&repo=qsharpy&countColor=%237B1E7A" />
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Bogdan Bujor. I build things and see what sticks.">
+</picture>
 </p>
 
+Hey, I'm Bogdan, from Romania. Pipelines, containers and dashboards are my home turf. The rest of the time I ship my own things, and lately that means 3D printing people's race routes.
+
+### What I'm building
+
+**[Relief](https://relief3d.ro)** is my main project: the route of your race, 3D-printed in relief over a satellite map, with your name and finish time on it.
+
+**[Azure Templates Navigator](https://github.com/qSharpy/azure-templates-navigator)** tells you if an Azure pipeline will fail before you queue it. One Go language server, running in both [VS Code](https://marketplace.visualstudio.com/items?itemName=bogdanbujor.azure-templates-navigator) and [JetBrains IDEs](https://plugins.jetbrains.com/plugin/30272-azure-templates-navigator).
+
+**[Just Print](https://github.com/qSharpy/just-print)** prints from your phone. No ads, no account, and your files never leave your Wi-Fi.
+
+<p>
+<a href="https://github.com/qSharpy/azure-templates-navigator"><img src="assets/azure-templates-navigator.png" width="49%" alt="A graph of which pipelines use a template, in Azure Templates Navigator"></a>
+<a href="https://qsharpy.github.io/just-print/"><img src="assets/just-print.png" width="49%" alt="Just Print: print from your phone, no ads, no account"></a>
+</p>
+
+### What I'm into right now
+
+- Learning AI properly, and sharing what I pick up
+- Making slow things fast, with graphs to prove it
+
+I'm on X as [@qeThaNoL](https://x.com/qeThaNoL). Come say hi, *în română* works too.
