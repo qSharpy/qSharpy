@@ -19,6 +19,8 @@ Hey, I'm Bogdan, from Romania. Pipelines, containers and dashboards are my home 
 
 **Co-driver** lets you talk to Claude from Android Auto: tap, ask, hear the answer. It runs on your own computer, with your own Claude sign-in. Early version, not road-tested yet.
 
+**Braces Compare** shows what braces really did. It lines up 3D dental scans, CTs and X-rays from different dates and measures how far each tooth moved. Runs only on your own Mac, so the records never leave it.
+
 <p>
 <a href="https://github.com/qSharpy/azure-templates-navigator"><img src="assets/azure-templates-navigator.png" width="49%" alt="Azure Templates Navigator: see your pipeline fail before you queue it"></a>
 <a href="https://qsharpy.github.io/just-print/"><img src="assets/just-print.png" width="49%" alt="Just Print: print from your phone, no ads, no account"></a>
@@ -26,6 +28,9 @@ Hey, I'm Bogdan, from Romania. Pipelines, containers and dashboards are my home 
 <p>
 <img src="assets/drum-bun.png" width="49%" alt="Drum Bun: your phone feels every pothole">
 <img src="assets/co-driver.png" width="49%" alt="Co-driver: talk to Claude from your car">
+</p>
+<p>
+<img src="assets/braces-compare.png" width="49%" alt="Braces Compare: see what your braces really did">
 </p>
 
 ### What I'm into right now
